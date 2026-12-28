@@ -1,0 +1,128 @@
+{
+  "id": "demo_page",
+  "title": "Synthetic 4-Koma Demo Page",
+  "source": "../demo_raw.png",
+  "output_name": "demo_page_zh.png",
+  "clean": [
+    {
+      "id": "p1_r",
+      "mode": "bubble_ink",
+      "fill_mode": "white",
+      "ink_luma": 225,
+      "ink_chroma": 55,
+      "dilate_px": 4,
+      "rect": [736, 76, 228, 228]
+    },
+    {
+      "id": "p1_l",
+      "mode": "bubble_ink",
+      "fill_mode": "white",
+      "ink_luma": 225,
+      "ink_chroma": 55,
+      "dilate_px": 4,
+      "rect": [108, 92, 164, 196]
+    },
+    {
+      "id": "p2_r",
+      "mode": "bubble_ink",
+      "fill_mode": "inpaint",
+      "interior_only": false,
+      "ink_luma": 170,
+      "ink_chroma": 120,
+      "protect_chroma": 130,
+      "dilate_px": 3,
+      "rect": [750, 444, 184, 168]
+    },
+    {
+      "id": "p2_l",
+      "mode": "bubble_ink",
+      "fill_mode": "white",
+      "ink_luma": 225,
+      "ink_chroma": 55,
+      "dilate_px": 4,
+      "rect": [110, 420, 230, 216],
+      "protect_rects": [[130, 560, 44, 44]]
+    },
+    {
+      "id": "p3_r",
+      "mode": "bubble_ink",
+      "fill_mode": "white",
+      "ink_luma": 195,
+      "ink_chroma": 255,
+      "protect_chroma": 255,
+      "ink_max_chroma": 255,
+      "ink_min_chroma": 90,
+      "dilate_px": 4,
+      "rect": [772, 800, 152, 144]
+    },
+    {
+      "id": "p4_r",
+      "mode": "bubble_ink",
+      "fill_mode": "white",
+      "ink_luma": 225,
+      "ink_chroma": 55,
+      "dilate_px": 4,
+      "rect": [694, 1094, 272, 232]
+    }
+  ],
+  "texts": [
+    {
+      "id": "p1_r",
+      "role": "normal",
+      "font_size": 25,
+      "line_height": 1.2,
+      "box": [762, 100, 176, 180],
+      "text": "深藏青墨迹也能\n无损护边擦净！"
+    },
+    {
+      "id": "p1_l",
+      "role": "narration",
+      "font_size": 25,
+      "line_height": 1.22,
+      "box": [124, 108, 132, 164],
+      "text": "第一格\n宋体旁白"
+    },
+    {
+      "id": "p2_r",
+      "role": "normal",
+      "font_size": 24,
+      "line_height": 1.18,
+      "box": [752, 438, 180, 180],
+      "text": "粉底气泡修复\n底色毫不刷白"
+    },
+    {
+      "id": "p2_l",
+      "role": "soft",
+      "font_size": 24,
+      "line_height": 1.18,
+      "box": [150, 446, 150, 160],
+      "text": "左下小红心用\n禁区完整保留"
+    },
+    {
+      "id": "p3_r",
+      "role": "bold",
+      "font_size": 28,
+      "line_height": 1.18,
+      "color": "#2667D4",
+      "box": [762, 788, 172, 168],
+      "text": "原画蓝字\n保真还原！"
+    },
+    {
+      "id": "p4_r",
+      "role": "shout",
+      "font_size": 27,
+      "line_height": 1.14,
+      "box": [718, 1110, 224, 200],
+      "text": "竖排省略……\n波浪～纵中横!?\n<tcy>100</tcy>分完工！"
+    },
+    {
+      "id": "footer_note",
+      "role": "margin_note",
+      "direction": "horizontal",
+      "font_size": 16,
+      "color": "#555864",
+      "box": [60, 1422, 960, 36],
+      "text": "注：本示例四格图完全由 Python 程序实时绘制，不含任何第三方版权素材。"
+    }
+  ]
+}

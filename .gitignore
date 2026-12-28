@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+cookies.txt
+
+# Downloaded fonts (large binaries; use scripts/download_fonts.py instead)
+fonts/*.ttf
+fonts/*.otf
+fonts/*.ttc
+fonts/*.woff2
+fonts/*.7z
+fonts/*.zip
+
+# Copyrighted comic pages, intermediates, exports & archives
+raw/
+originals/
+work/
+detect/
+cleaned/
+exports/
+qc/
+output/
+*.zip
+*.cbz
+*.cbr
+*.pdf
+
+# Demo generated artifacts (can be regenerated via examples/generate_demo.py)
+examples/out/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -14,6 +14,16 @@
 
 ---
 
+## 实拍效果对比（Before / After）
+
+![mangakit Before / After Showcase](docs/assets/showcase_before_after.jpg)
+
+> 单页实测涵盖：**宋体旁白 + 圆体对白双字体分层** · **两位数 `15` 自动纵中横（TCY）** · **原生竖排 `<ruby>` 旁注** · **竖排省略号 `……` 旋转** · **彩色边框无损护边去字** · **画内彩底特效字保留原画 + 侧边译注**。
+>
+> *展示用单页原作版权归属 © KAMITSUBAKI STUDIO /《花譜漫画》，仅作非营利开源排版引擎技术演示，本仓库不含任何完整原图集或成品合集。*
+
+---
+
 ## 核心特性
 
 - **零盲猜气泡探测（`detect` / `scaffold`）**：自动识别全彩/黑白漫画中的白气泡与旁白框，输出带 `100px` 坐标网格的调试图（`*.grid.jpg`），并一键生成标准 `pages/<id>.json` 骨架。
@@ -140,7 +150,9 @@ mangakit/
 ├── skills/mangakit/
 │   └── SKILL.md           # 标准 Agent Skill 规范
 ├── docs/
-│   └── FIELD_GUIDE.md     # 实战避坑与调参指南（竖排标点 / 护边参数 / AI 融合 / 多 Agent 质检）
+│   ├── FIELD_GUIDE.md     # 实战避坑与调参指南（中文）
+│   ├── FIELD_GUIDE.en.md  # Field Guide: pitfalls & parameter tuning (English)
+│   └── assets/            # README 对比展示图
 ├── examples/
 │   ├── generate_demo.py   # 零版权合成四格测试生成器 & 端到端演示
 │   └── sample_page.json   # 标准页配置 Schema 参考
@@ -155,6 +167,6 @@ mangakit/
 
 ## 文档与版权说明
 
-- **实战避坑与调参指南**：[`docs/FIELD_GUIDE.md`](docs/FIELD_GUIDE.md)
+- **实战避坑与调参指南**：[中文版 `docs/FIELD_GUIDE.md`](docs/FIELD_GUIDE.md) | [English `docs/FIELD_GUIDE.en.md`](docs/FIELD_GUIDE.en.md)
 - **开源协议**：本项目代码与文档采用 [MIT License](LICENSE)。
-- **版权声明**：本仓库**不包含任何第三方受版权保护的漫画图片或成品**；示例测试图完全由 `examples/generate_demo.py` 通过代码即时合成。请在遵守原作品版权政策与非营利/授权前提下使用本工具，勿将受版权保护的原图或成片直接提交至公开代码仓库（`.gitignore` 已默认屏蔽 `raw/`、`cleaned/`、`exports/`、`*.zip`、`*.cbz` 等目录与归档）。
+- **版权声明**：除 README 中单张缩放展示用的 Before/After 效果对比图（原作 © KAMITSUBAKI STUDIO /《花譜漫画》，仅作非营利技术演示）外，本仓库**不包含任何完整漫画原图、批量成品或译文合集**；可运行示例 `examples/generate_demo.py` 完全由代码即时合成。请在遵守原作品版权政策前提下使用本工具，勿将受版权保护的原图集或成片批量提交至公开仓库（`.gitignore` 已默认屏蔽 `raw/`、`cleaned/`、`exports/`、`*.zip`、`*.cbz` 等目录与归档）。

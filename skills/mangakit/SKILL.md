@@ -93,7 +93,7 @@ Fix coordinates, cleaning parameters, or phrasing in `pages/<id>.json`, then re-
   - Use `「」` for quotes.
 - **Geometric centering**: Align `box` to the main body of the oval/cloud bubble, excluding the speech tail or tiny spikes.
 
-## Hard-Earned Pitfalls (Read `docs/FIELD_GUIDE.md` for Full Recipes)
+## Hard-Earned Pitfalls (Read `docs/FIELD_GUIDE.en.md` / `docs/FIELD_GUIDE.md` for Full Recipes)
 
 - **Deep navy / violet ink specks**: Covered automatically inside the eroded bubble core (`ink_max_chroma=130`). If ink touches a colored border and gets excluded by `interior_only`, add a tight region with `interior_only: false, ink_chroma: 130, protect_chroma: 130, fill_mode: "white"`.
 - **Pink / gradient / patterned bubbles**: Use a single clean rect covering the text with `interior_only: false, fill_mode: "inpaint", ink_luma: 170–218` (strictly lower than the background luma!), `dilate_px: 2–3`.

@@ -12,6 +12,16 @@
 
 ---
 
+## Real-World Showcase (Before / After)
+
+![mangakit Before / After Showcase](docs/assets/showcase_before_after.jpg)
+
+> Single-page showcase featuring: **Serif narration + Rounded dialogue layering** · **Automatic 2-digit TCY (`15`)** · **Native vertical `<ruby>` furigana** · **Auto-rotated vertical ellipsis (`……`)** · **Lossless colored-border cleaning** · **Preserved in-art colored SFX with side note**.
+>
+> *Original single-page artwork © KAMITSUBAKI STUDIO / KAF's Comics, shown at reduced web resolution strictly for non-commercial technical demonstration. No full comic archives or raw page sets are included in this repository.*
+
+---
+
 ## Key Features
 
 - **Zero-Guesswork Bubble Detection (`detect` / `scaffold`)**: Detects speech bubbles and narration boxes, outputs `100px` coordinate debug grids (`*.grid.jpg`), and scaffolds portable relative-path `pages/<id>.json` configs.
@@ -30,7 +40,7 @@
   - `sheet`: Per-page triple contact sheets (`original | cleaned | export`) for every text box.
   - `crop`: Multi-region 2×–3× zoomed triple crops for close inspection.
   - `audit`: Three battle-tested pixel audits — **white-fill border damage (`--fill`)**, **dual-signal bubble centering & border collision (`--align`)**, and **vivid colored original ink fidelity (`--color`)**.
-- **Agent-Native Skill & Field Guide**: Includes [`skills/mangakit/SKILL.md`](skills/mangakit/SKILL.md) and the full Chinese field guide [`docs/FIELD_GUIDE.md`](docs/FIELD_GUIDE.md).
+- **Agent-Native Skill & Field Guide**: Includes [`skills/mangakit/SKILL.md`](skills/mangakit/SKILL.md) and bilingual Field Guides ([English `docs/FIELD_GUIDE.en.md`](docs/FIELD_GUIDE.en.md) | [中文 `docs/FIELD_GUIDE.md`](docs/FIELD_GUIDE.md)).
 
 ---
 
@@ -96,7 +106,8 @@ Copy [`skills/mangakit/`](skills/mangakit/) into your AI coding agent's skills f
 
 ---
 
-## License & Copyright Notice
+## Documentation, License & Copyright Notice
 
-- Licensed under the [MIT License](LICENSE).
-- **Zero third-party copyrighted artwork**: This repository contains only code, documentation, and a procedural synthetic demo generator (`examples/generate_demo.py`). Always respect copyright holders' policies and avoid committing copyrighted comic pages or archives to public repositories (`.gitignore` excludes `raw/`, `cleaned/`, `exports/`, `*.zip`, `*.cbz` by default).
+- **Field Guide (Pitfalls & Parameter Tuning)**: [English `docs/FIELD_GUIDE.en.md`](docs/FIELD_GUIDE.en.md) | [简体中文 `docs/FIELD_GUIDE.md`](docs/FIELD_GUIDE.md)
+- **License**: Licensed under the [MIT License](LICENSE).
+- **Copyright Notice**: Aside from the single downscaled Before/After demonstration image in the README (original artwork © KAMITSUBAKI STUDIO / KAF's Comics, used strictly for non-commercial technical showcase), this repository contains **no comic page sets or translated archives**; the runnable demo (`examples/generate_demo.py`) is 100% procedurally synthesized. Always respect copyright holders' policies and avoid committing copyrighted comic pages or archives to public repositories (`.gitignore` excludes `raw/`, `cleaned/`, `exports/`, `*.zip`, `*.cbz` by default).

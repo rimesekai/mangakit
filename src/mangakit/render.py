@@ -587,8 +587,10 @@ class ChromeOverlayRenderer:
             "--force-device-scale-factor=1",
             f"--remote-debugging-port={self._cdp_port}",
             f"--user-data-dir={self._profile_dir}",
-            "about:blank",
         ]
+        if os.environ.get("CI") or os.environ.get("MANGAKIT_NO_SANDBOX"):
+            cmd.extend(["--no-sandbox", "--disable-dev-shm-usage"])
+        cmd.append("about:blank")
         self._proc = subprocess.Popen(
             cmd,
             stdout=subprocess.DEVNULL,

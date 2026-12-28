@@ -1,5 +1,11 @@
 # mangakit
 
+[![CI](https://github.com/rimesekai/mangakit/actions/workflows/ci.yml/badge.svg)](https://github.com/rimesekai/mangakit/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](pyproject.toml)
+
+**简体中文** | [English](README.en.md)
+
 > **Lossless comic cleaning, OpenType vertical typesetting, and pixel-level QC toolkit — built for Agent-Native manga localization.**
 >
 > 无损护边去字 · 无头 Chrome OpenType 日式竖排渲染 · AI 局部羽化融合 · 像素级质检审计套件（附标准 Agent Skill）
@@ -52,7 +58,7 @@
 需要 Python `>= 3.10` 以及本机已安装任意 Chromium 系浏览器（Google Chrome / Microsoft Edge / Chromium）。
 
 ```bash
-git clone https://github.com/<your-username>/mangakit.git
+git clone https://github.com/rimesekai/mangakit.git
 cd mangakit
 
 # 推荐使用 uv 或 pip 以可编辑模式安装

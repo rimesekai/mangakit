@@ -50,6 +50,11 @@ dev = [
 [project.scripts]
 mangakit = "mangakit.cli:main"
 
+[project.urls]
+Homepage = "https://github.com/rimesekai/mangakit"
+Repository = "https://github.com/rimesekai/mangakit"
+Issues = "https://github.com/rimesekai/mangakit/issues"
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/mangakit"]
 

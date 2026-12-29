@@ -14,11 +14,25 @@
 
 ## Real-World Showcase (Before / After)
 
+### 1. Standard 4-Koma Page: Dual-Font Vertical Typesetting & Edge-Preserving Cleaning
+
 ![mangakit Before / After Showcase](docs/assets/showcase_before_after.jpg)
 
 > Single-page showcase featuring: **Serif narration + Rounded dialogue layering** · **Automatic 2-digit TCY (`15`)** · **Native vertical `<ruby>` furigana** · **Auto-rotated vertical ellipsis (`……`)** · **Lossless colored-border cleaning** · **Preserved in-art colored SFX with side note**.
+
+### 2. Local AI Feathered Blending: Floating Text over Hair & Eyes (Episode 10, Panel 3)
+
+![mangakit AI Feathered Blend Showcase](docs/assets/showcase_010_ai_blend.jpg)
+
+> For floating Japanese text drawn directly over gradient hair and eye line art, **`mangakit blend --feather 17`** pastes **only** the AI-inpainted text rectangles back onto the original image with Gaussian feathering — keeping **character faces, eyes, and hair lines 100% original pixels**, followed by soft-shadowed white OpenType vertical typesetting.
+
+### 3. Character Sheet: AI Gradient Cleanup & Horizontal Typography Hierarchy
+
+![mangakit Character Sheet Before / After Showcase](docs/assets/showcase_haru_profile.jpg)
+
+> For a borderless character profile card over a dark purple gradient staircase, AI feathered blending removes the original text cleanly while **horizontal typography roles (`profile_title` / `profile_label` / `profile_value`)** preserve the yellow-and-white visual hierarchy.
 >
-> *Original single-page artwork © KAMITSUBAKI STUDIO / KAF's Comics, shown at reduced web resolution strictly for non-commercial technical demonstration. No full comic archives or raw page sets are included in this repository.*
+> *Original single-page and excerpt artwork © KAMITSUBAKI STUDIO / KAF's Comics, shown at reduced web resolution strictly for non-commercial technical demonstration. No full comic archives or raw page sets are included in this repository.*
 
 ---
 
@@ -110,4 +124,4 @@ Copy [`skills/mangakit/`](skills/mangakit/) into your AI coding agent's skills f
 
 - **Field Guide (Pitfalls & Parameter Tuning)**: [English `docs/FIELD_GUIDE.en.md`](docs/FIELD_GUIDE.en.md) | [简体中文 `docs/FIELD_GUIDE.md`](docs/FIELD_GUIDE.md)
 - **License**: Licensed under the [MIT License](LICENSE).
-- **Copyright Notice**: Aside from the single downscaled Before/After demonstration image in the README (original artwork © KAMITSUBAKI STUDIO / KAF's Comics, used strictly for non-commercial technical showcase), this repository contains **no comic page sets or translated archives**; the runnable demo (`examples/generate_demo.py`) is 100% procedurally synthesized. Always respect copyright holders' policies and avoid committing copyrighted comic pages or archives to public repositories (`.gitignore` excludes `raw/`, `cleaned/`, `exports/`, `*.zip`, `*.cbz` by default).
+- **Copyright Notice**: Aside from a few downscaled Before/After demonstration images in the README (original artwork © KAMITSUBAKI STUDIO / KAF's Comics, used strictly for non-commercial technical showcase), this repository contains **no comic page sets or translated archives**; the runnable demo (`examples/generate_demo.py`) is 100% procedurally synthesized. Always respect copyright holders' policies and avoid committing copyrighted comic pages or archives to public repositories (`.gitignore` excludes `raw/`, `cleaned/`, `exports/`, `*.zip`, `*.cbz` by default).

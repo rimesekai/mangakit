@@ -16,11 +16,25 @@
 
 ## 实拍效果对比（Before / After）
 
+### 1. 基础四格漫画：双字体竖排与护边去字
+
 ![mangakit Before / After Showcase](docs/assets/showcase_before_after.jpg)
 
 > 单页实测涵盖：**宋体旁白 + 圆体对白双字体分层** · **两位数 `15` 自动纵中横（TCY）** · **原生竖排 `<ruby>` 旁注** · **竖排省略号 `……` 旋转** · **彩色边框无损护边去字** · **画内彩底特效字保留原画 + 侧边译注**。
+
+### 2. AI 局部羽化融合：浮空字压发梢与眼眸（第 10 话第 3 格）
+
+![mangakit AI Feathered Blend Showcase](docs/assets/showcase_010_ai_blend.jpg)
+
+> 面对直接压在粉发渐变与眼睛边缘的悬浮日文，仅将 AI 去字结果的文字矩形通过 **`mangakit blend --feather 17`** 局部高斯羽化贴回原图，**人物面部、瞳孔与发丝线条保持 100% 原始像素**，再以柔和深紫投影叠排白色竖排译文。
+
+### 3. 人设设定卡：AI 渐变底去字与横排分层排版
+
+![mangakit Character Sheet Before / After Showcase](docs/assets/showcase_haru_profile.jpg)
+
+> 针对无气泡框、暗紫渐变楼梯底的人设设定卡，结合 AI 局部羽化去字与 **横排多角色字体（`profile_title` / `profile_label` / `profile_value`）** 精确对齐复原原版黄白信息层级。
 >
-> *展示用单页原作版权归属 © KAMITSUBAKI STUDIO /《花譜漫画》，仅作非营利开源排版引擎技术演示，本仓库不含任何完整原图集或成品合集。*
+> *展示用单页与局部裁切原作版权归属 © KAMITSUBAKI STUDIO /《花譜漫画》，仅作非营利开源排版引擎技术演示，本仓库不含任何完整原图集或成品合集。*
 
 ---
 
@@ -169,4 +183,4 @@ mangakit/
 
 - **实战避坑与调参指南**：[中文版 `docs/FIELD_GUIDE.md`](docs/FIELD_GUIDE.md) | [English `docs/FIELD_GUIDE.en.md`](docs/FIELD_GUIDE.en.md)
 - **开源协议**：本项目代码与文档采用 [MIT License](LICENSE)。
-- **版权声明**：除 README 中单张缩放展示用的 Before/After 效果对比图（原作 © KAMITSUBAKI STUDIO /《花譜漫画》，仅作非营利技术演示）外，本仓库**不包含任何完整漫画原图、批量成品或译文合集**；可运行示例 `examples/generate_demo.py` 完全由代码即时合成。请在遵守原作品版权政策前提下使用本工具，勿将受版权保护的原图集或成片批量提交至公开仓库（`.gitignore` 已默认屏蔽 `raw/`、`cleaned/`、`exports/`、`*.zip`、`*.cbz` 等目录与归档）。
+- **版权声明**：除 README 中少量缩放展示用的 Before/After 效果对比图（原作 © KAMITSUBAKI STUDIO /《花譜漫画》，仅作非营利技术演示）外，本仓库**不包含任何完整漫画原图、批量成品或译文合集**；可运行示例 `examples/generate_demo.py` 完全由代码即时合成。请在遵守原作品版权政策前提下使用本工具，勿将受版权保护的原图集或成片批量提交至公开仓库（`.gitignore` 已默认屏蔽 `raw/`、`cleaned/`、`exports/`、`*.zip`、`*.cbz` 等目录与归档）。

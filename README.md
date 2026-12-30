@@ -179,8 +179,9 @@ mangakit/
 
 ---
 
-## 文档与版权说明
+## 姊妹项目与版权说明
 
+- **姊妹项目（Agent-Native 本地化套件）**：[**`rimesekai/fansubkit`**](https://github.com/rimesekai/fansubkit) — 端到端 VTuber 与日语电台熟肉工具链（资源圆体 + 7 种情绪字体双层描边柔影 ASS 引擎、免费三档 ASR、跨平台压制验收与多模态 QA）。
 - **实战避坑与调参指南**：[中文版 `docs/FIELD_GUIDE.md`](docs/FIELD_GUIDE.md) | [English `docs/FIELD_GUIDE.en.md`](docs/FIELD_GUIDE.en.md)
 - **开源协议**：本项目代码与文档采用 [MIT License](LICENSE)。
 - **版权声明**：除 README 中少量缩放展示用的 Before/After 效果对比图（原作 © KAMITSUBAKI STUDIO /《花譜漫画》，仅作非营利技术演示）外，本仓库**不包含任何完整漫画原图、批量成品或译文合集**；可运行示例 `examples/generate_demo.py` 完全由代码即时合成。请在遵守原作品版权政策前提下使用本工具，勿将受版权保护的原图集或成片批量提交至公开仓库（`.gitignore` 已默认屏蔽 `raw/`、`cleaned/`、`exports/`、`*.zip`、`*.cbz` 等目录与归档）。

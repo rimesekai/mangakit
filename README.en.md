@@ -120,8 +120,9 @@ Copy [`skills/mangakit/`](skills/mangakit/) into your AI coding agent's skills f
 
 ---
 
-## Documentation, License & Copyright Notice
+## Sister Project, Documentation & License
 
+- **Sister Project (Agent-Native Localization Suite)**: [**`rimesekai/fansubkit`**](https://github.com/rimesekai/fansubkit) — End-to-end VTuber & Japanese radio fansub toolkit (expressive multi-font dual-stroke ASS engine, 3-tier free ASR, cross-platform burn & 2x2 QA, and multimodal checks).
 - **Field Guide (Pitfalls & Parameter Tuning)**: [English `docs/FIELD_GUIDE.en.md`](docs/FIELD_GUIDE.en.md) | [简体中文 `docs/FIELD_GUIDE.md`](docs/FIELD_GUIDE.md)
 - **License**: Licensed under the [MIT License](LICENSE).
 - **Copyright Notice**: Aside from a few downscaled Before/After demonstration images in the README (original artwork © KAMITSUBAKI STUDIO / KAF's Comics, used strictly for non-commercial technical showcase), this repository contains **no comic page sets or translated archives**; the runnable demo (`examples/generate_demo.py`) is 100% procedurally synthesized. Always respect copyright holders' policies and avoid committing copyrighted comic pages or archives to public repositories (`.gitignore` excludes `raw/`, `cleaned/`, `exports/`, `*.zip`, `*.cbz` by default).
